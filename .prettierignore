@@ -1,0 +1,9 @@
+node_modules
+dist
+build
+.git
+package-lock.json
+img
+font
+*.min.js
+*.min.css
